@@ -18,7 +18,7 @@ Deploy a Wazuh SIEM on an Ubuntu Server VM using Docker.
 3. Cloned the Wazuh Docker repository.
 4. Generated SSL certificates.
 5. Started the Wazuh containers.
-6. Configured VirtualBox port forwarding (8443 → 443).
+6. Configured VirtualBox port forwarding (8443 to 443).
 7. Accessed the Wazuh dashboard from the host machine.
 
 ## Issue Encountered
