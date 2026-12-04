@@ -11,7 +11,7 @@ This project demonstrates endpoint monitoring, security event investigation, thr
 - **Endpoint:** Windows 11 with Wazuh Agent and Sysmon
 - **Virtualization:** VirtualBox
 
-![Wazuh SOC Lab Architecture](diagrams/SOC-Lab-Architecture.drawio.png)
+<img src="diagrams/SOC-Lab-Architecture.drawio.png" alt="Wazuh SOC Lab Architecture" width="600">
 
 ## Investigation Write-ups
 
