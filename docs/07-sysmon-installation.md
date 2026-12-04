@@ -4,8 +4,13 @@
 Sysmon v15.21
 
 ## Configuration
-- SwiftOnSecurity Sysmon configuration
-- Configuration file: `sysmonconfig-export.xml`
+
+Attempted to install Sysmon using the SwiftOnSecurity
+configuration file, `sysmonconfig-export.xml`.
+
+The configuration validated, but Windows failed to register
+the event manifest. After forced removal, installation
+succeeded without specifying a configuration file.
 
 ## Installation
 
