@@ -30,10 +30,29 @@ Wazuh Discover displayed:
 - Event Channel
 - Event ID
 
-## Planned
+## Additional Completed Investigations
 
-- PowerShell detection
-- Failed logins
-- File Integrity Monitoring
-- MITRE ATT&CK mapping
-- Custom Wazuh rules
+### Account Discovery
+Generated Windows account enumeration activity and reviewed the
+resulting evidence in Wazuh. Mapped the activity to MITRE ATT&CK
+T1087, Account Discovery.
+
+### Failed Logins
+Generated failed Windows authentication attempts and reviewed
+Security Event ID 4625 in Wazuh.
+
+### File Integrity Monitoring
+Monitored a designated Windows directory and verified that Wazuh
+recorded file modifications and deletions.
+
+### Overall Security Assessment
+Identified an insecure Windows account lockout policy, updated
+the settings, and verified remediation through another
+Wazuh assessment.
+
+## Next Steps
+
+- Expand investigation write-ups with commands, event evidence,
+  analysis, and limitations.
+- Test a dedicated PowerShell detection scenario.
+- Develop and validate custom Wazuh detection rules.
