@@ -13,6 +13,13 @@ This project demonstrates endpoint monitoring, security event investigation, thr
 
 ![Wazuh SOC Lab Architecture](diagrams/SOC-Lab-Architecture.drawio.png)
 
+## Investigation Write-ups
+
+- [Local Group Discovery](docs/09-local-group-discovery.md):
+  Ran local group enumeration and reviewed the process evidence in Wazuh.
+- [Account Lockout Remediation](docs/10-account-lockout-remediation.md):
+  Updated Windows lockout settings and verified that Wazuh check 26006 passed.
+
 ## Security Investigations
 
 ### Windows Endpoint Monitoring
