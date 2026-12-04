@@ -1,4 +1,4 @@
-# Wazuh Installation
+# Wazuh Deployment/Troubleshooting
 
 ## Goal
 
